@@ -1,1 +1,1 @@
-console.log('Hello, JavaScript!')
+console.log('Hello, JavaScript!')//nao mostrar console.log no console do navegador//
